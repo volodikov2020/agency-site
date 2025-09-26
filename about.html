@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>О компании — AGENCY</title>
+  <meta name="description" content="Кто мы: команда AGENCY. Наши ценности, подход и результаты клиентов." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному контенту</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="На главную">
+        <img src="assets/img/logo.svg" alt="AGENCY логотип" width="32" height="32" />
+        <span class="logo__text">AGENCY</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="sr-only">Открыть меню</span>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Главная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link is-active" href="about.html">О компании</a></li>
+          <li class="nav__item"><a class="nav__link" href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-header__title">О компании</h1>
+        <p class="page-header__subtitle">Мы — команда дизайнеров, разработчиков и стратегов, которая мыслит результатами.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--2">
+          <article class="card">
+            <h2 class="card__title">Наш подход</h2>
+            <p class="card__text">Работаем спринтами, прозрачно и нацелено на KPI: скорость, конверсия, удержание.</p>
+          </article>
+          <article class="card">
+            <h2 class="card__title">Ценности</h2>
+            <p class="card__text">Честность, экспертиза, ответственность. Мы говорим правду и делаем то, что обещаем.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Факты</h2>
+        <ul class="facts">
+          <li class="facts__item"><strong>10+</strong> лет опыта</li>
+          <li class="facts__item"><strong>150+</strong> завершённых проектов</li>
+          <li class="facts__item"><strong>30%</strong> средний рост конверсии у клиентов</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="index.html" class="logo">
+          <img src="assets/img/logo.svg" alt="AGENCY" width="24" height="24" />
+          <span class="logo__text">AGENCY</span>
+        </a>
+        <p class="footer__copy">© 2025 AGENCY. Все права защищены.</p>
+      </div>
+      <div class="footer__col">
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a class="footer__link is-active" href="about.html">О компании</a>
+          <a class="footer__link" href="contact.html">Контакты</a>
+          <a class="footer__link" href="index.html#services">Услуги</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <p class="footer__label">Мы на связи</p>
+        <a class="footer__link" href="mailto:hello@agency.ru">hello@agency.ru</a>
+        <a class="footer__link" href="tel:+78000000000">+7 (800) 000-00-00</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/scripts.js" defer></script>
+</body>
+</html>

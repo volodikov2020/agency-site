@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AGENCY — Digital-агентство</title>
+  <meta name="description" content="Digital-агентство: стратегический маркетинг, веб-разработка, дизайн. Кейсы, услуги и контактная форма." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml" />
+  <meta property="og:title" content="AGENCY — Digital-агентство" />
+  <meta property="og:description" content="Мы создаём сайты, бренды и рекламные кампании, которые дают результат." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/hero.webp" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному контенту</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="На главную">
+        <img src="assets/img/logo.svg" alt="AGENCY логотип" width="32" height="32" />
+        <span class="logo__text">AGENCY</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="sr-only">Открыть меню</span>
+      </button>
+
+      <nav id="site-nav" class="nav" aria-label="Главная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link is-active" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О компании</a></li>
+          <li class="nav__item"><a class="nav__link" href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Digital-решения, которые двигают ваш бизнес</h1>
+          <p class="hero__subtitle">Стратегия, дизайн и разработка — полный цикл под ваши цели.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="contact.html">Обсудить проект</a>
+            <a class="btn btn--ghost" href="#services">Наши услуги</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="assets/img/hero.webp" alt="Команда работает над цифровым проектом" width="640" height="480" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section__title">Услуги</h2>
+        <div class="grid grid--3">
+          <article class="card service">
+            <h3 class="service__title">Веб-разработка</h3>
+            <p class="service__desc">Адаптивные сайты, лендинги, SPA. Чистый код, скорость и SEO.</p>
+          </article>
+          <article class="card service">
+            <h3 class="service__title">Дизайн и брендинг</h3>
+            <p class="service__desc">UI/UX, айдентика, прототипы. Удобно, современно, узнаваемо.</p>
+          </article>
+          <article class="card service">
+            <h3 class="service__title">Маркетинг</h3>
+            <p class="service__desc">Контент, реклама, аналитика. Рост лидов и продаж.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Портфолио</h2>
+        <div class="grid grid--3">
+          <article class="card portfolio">
+            <img class="card__img" src="assets/img/portfolio-1.webp" alt="Проект e-commerce платформы" width="360" height="240" loading="lazy" />
+            <div class="card__body">
+              <h3 class="card__title">E-commerce платформа</h3>
+              <p class="card__text">Скорость, конверсия и удобный поиск по каталогу.</p>
+            </div>
+          </article>
+          <article class="card portfolio">
+            <img class="card__img" src="assets/img/portfolio-2.webp" alt="Лендинг для SaaS" width="360" height="240" loading="lazy" />
+            <div class="card__body">
+              <h3 class="card__title">SaaS лендинг</h3>
+              <p class="card__text">Чёткая ценность, CTA и интеграции с CRM.</p>
+            </div>
+          </article>
+          <article class="card portfolio">
+            <img class="card__img" src="assets/img/portfolio-3.webp" alt="Редизайн сайта для бренда" width="360" height="240" loading="lazy" />
+            <div class="card__body">
+              <h3 class="card__title">Редизайн бренда</h3>
+              <p class="card__text">Новый визуальный язык и улучшенный UX.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <h2 class="cta__title">Готовы начать? Расскажите о задаче</h2>
+        <a class="btn btn--primary btn--lg" href="contact.html">Связаться</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="index.html" class="logo">
+          <img src="assets/img/logo.svg" alt="AGENCY" width="24" height="24" />
+          <span class="logo__text">AGENCY</span>
+        </a>
+        <p class="footer__copy">© 2025 AGENCY. Все права защищены.</p>
+      </div>
+      <div class="footer__col">
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a class="footer__link" href="about.html">О компании</a>
+          <a class="footer__link" href="contact.html">Контакты</a>
+          <a class="footer__link" href="#services">Услуги</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <p class="footer__label">Мы на связи</p>
+        <a class="footer__link" href="mailto:hello@agency.ru">hello@agency.ru</a>
+        <a class="footer__link" href="tel:+78000000000">+7 (800) 000-00-00</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/scripts.js" defer></script>
+</body>
+</html>

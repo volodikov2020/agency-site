@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакты — AGENCY</title>
+  <meta name="description" content="Свяжитесь с AGENCY: форма обратной связи, email и телефон." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному контенту</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="На главную">
+        <img src="assets/img/logo.svg" alt="AGENCY логотип" width="32" height="32" />
+        <span class="logo__text">AGENCY</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="sr-only">Открыть меню</span>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Главная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О компании</a></li>
+          <li class="nav__item"><a class="nav__link is-active" href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-header__title">Контакты</h1>
+        <p class="page-header__subtitle">Оставьте заявку — ответим в течение рабочего дня.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--2">
+          <div>
+            <h2 class="section__title">Форма обратной связи</h2>
+            <form id="contact-form" class="form" novalidate>
+              <div class="form__field">
+                <label class="form__label" for="name">Ваше имя</label>
+                <input class="form__input" id="name" name="name" type="text" placeholder="Иван Иванов" required minlength="2" />
+                <p class="form__error" data-error-for="name" aria-live="polite"></p>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="email">Email</label>
+                <input class="form__input" id="email" name="email" type="email" placeholder="you@example.com" required />
+                <p class="form__error" data-error-for="email" aria-live="polite"></p>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="phone">Телефон</label>
+                <input class="form__input" id="phone" name="phone" type="tel" placeholder="+7 999 123-45-67" pattern="^\\+?\\d[\\d\\s\\-\\(\\)]{9,}$" />
+                <p class="form__error" data-error-for="phone" aria-live="polite"></p>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="message">Сообщение</label>
+                <textarea class="form__input form__input--textarea" id="message" name="message" placeholder="Опишите задачу" required minlength="10" rows="6"></textarea>
+                <p class="form__error" data-error-for="message" aria-live="polite"></p>
+              </div>
+
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">Отправить</button>
+                <p class="form__note">Нажимая «Отправить», вы соглашаетесь с обработкой данных.</p>
+              </div>
+
+              <div class="form__status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div>
+            <h2 class="section__title">Контактная информация</h2>
+            <ul class="contact-list">
+              <li class="contact-list__item">
+                <strong>Email:</strong> <a href="mailto:hello@agency.ru">hello@agency.ru</a>
+              </li>
+              <li class="contact-list__item">
+                <strong>Телефон:</strong> <a href="tel:+78000000000">+7 (800) 000-00-00</a>
+              </li>
+              <li class="contact-list__item">
+                <strong>Адрес:</strong> Симферополь, ул. Примерная, 10
+              </li>
+            </ul>
+            <div class="map-placeholder" aria-label="Карта расположения">
+              <p>Здесь может быть карта (встраиваемый iframe или статичная картинка).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="index.html" class="logo">
+          <img src="assets/img/logo.svg" alt="AGENCY" width="24" height="24" />
+          <span class="logo__text">AGENCY</span>
+        </a>
+        <p class="footer__copy">© 2025 AGENCY. Все права защищены.</p>
+      </div>
+      <div class="footer__col">
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a class="footer__link" href="about.html">О компании</a>
+          <a class="footer__link is-active" href="contact.html">Контакты</a>
+          <a class="footer__link" href="index.html#services">Услуги</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <p class="footer__label">Мы на связи</p>
+        <a class="footer__link" href="mailto:hello@agency.ru">hello@agency.ru</a>
+        <a class="footer__link" href="tel:+78000000000">+7 (800) 000-00-00</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/scripts.js" defer></script>
+</body>
+</html>
